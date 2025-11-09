@@ -1,7 +1,7 @@
 import type { GetServerSidePropsContext } from "next";
 import type { AxiomAPIRequest } from "next-axiom";
 
-import { prisma } from "@quenti/prisma";
+import { db } from "@quenti/drizzle";
 
 import type { CreateNextContextOptions } from "./adapters/next";
 
@@ -11,7 +11,7 @@ type CreateContextOptions =
 
 export const createContext = ({ req, res }: CreateContextOptions) => {
   return {
-    prisma,
+    db,
     req,
     res,
     session: null,

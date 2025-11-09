@@ -1,5 +1,7 @@
 import { env } from "@quenti/env/client";
 import { deleteAvatar } from "@quenti/images/server";
+import { eq } from "@quenti/drizzle";
+import { user } from "@quenti/drizzle/schema";
 
 import type { NonNullableUserContext } from "../../lib/types";
 
@@ -13,14 +15,10 @@ export const removeAvatarHandler = async ({ ctx }: RemoveAvatarOptions) => {
 
   await deleteAvatar(ctx.session.user.id);
 
-  await ctx.prisma.user.update({
-    where: {
-      id: ctx.session.user.id,
-    },
-    data: {
-      image,
-    },
-  });
+  await ctx.db
+    .update(user)
+    .set({ image })
+    .where(eq(user.id, ctx.session.user.id));
 
   return { image };
 };

@@ -1,4 +1,6 @@
 import { env } from "@quenti/env/server";
+import { eq } from "@quenti/drizzle";
+import { user, organizationMembership } from "@quenti/drizzle/schema";
 
 import { TRPCError } from "@trpc/server";
 
@@ -11,12 +13,13 @@ type DeleteAccountOptions = {
 export const deleteAccountHandler = async ({ ctx }: DeleteAccountOptions) => {
   ctx.req.log.debug("user.deleteAccount");
 
-  const orgMembership = await ctx.prisma.organizationMembership.findUnique({
-    where: {
-      userId: ctx.session.user.id,
-    },
-  });
-  if (orgMembership) {
+  const [orgMember] = await ctx.db
+    .select()
+    .from(organizationMembership)
+    .where(eq(organizationMembership.userId, ctx.session.user.id))
+    .limit(1);
+
+  if (orgMember) {
     throw new TRPCError({
       code: "BAD_REQUEST",
       message:
@@ -24,11 +27,9 @@ export const deleteAccountHandler = async ({ ctx }: DeleteAccountOptions) => {
     });
   }
 
-  await ctx.prisma.user.delete({
-    where: {
-      id: ctx.session.user.id,
-    },
-  });
+  await ctx.db
+    .delete(user)
+    .where(eq(user.id, ctx.session.user.id));
 };
 
 export default deleteAccountHandler;

@@ -222,8 +222,11 @@ export const getHandler = async ({ ctx, input }: GetOptions) => {
   }
 
   if (member) {
-    await ctx.prisma
-      .$executeRaw`UPDATE ClassMembership SET viewedAt = NOW() WHERE id = ${member.id};`;
+    await ctx.db
+      .execute({
+        sql: "UPDATE ClassMembership SET viewedAt = datetime('now') WHERE id = ?",
+        args: [member.id],
+      });
   }
 
   const class_ = (

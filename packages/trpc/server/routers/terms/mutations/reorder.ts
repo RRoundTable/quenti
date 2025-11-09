@@ -1,41 +1,34 @@
-import { Prisma, type PrismaClient } from "@quenti/prisma/client";
+import { db, eq, and, asc } from "@quenti/drizzle";
+import { term } from "@quenti/drizzle/schema";
 
 export const reorder = async (
-  prisma: PrismaClient,
+  dbClient: typeof db,
   studySetId: string,
   submissionId?: string,
 ) => {
   // Sort all of the terms by rank, and update the ranks to be consecutive
-  const terms = await prisma.term.findMany({
-    where: {
-      studySetId: studySetId,
-      ...(submissionId
-        ? { submissionId, ephemeral: true }
-        : { ephemeral: false }),
-    },
-    orderBy: {
-      rank: "asc",
-    },
-  });
+  const terms = await dbClient
+    .select()
+    .from(term)
+    .where(
+      and(
+        eq(term.studySetId, studySetId),
+        submissionId
+          ? and(eq(term.submissionId, submissionId), eq(term.ephemeral, true))
+          : eq(term.ephemeral, false),
+      ),
+    )
+    .orderBy(asc(term.rank));
 
   if (!terms.length) return;
 
-  const vals = terms.map((term, i) => [
-    term.id,
-    term.studySetId,
-    term.word,
-    term.definition,
-    i,
-  ]);
-  const formatted = vals.map((x) => Prisma.sql`(${Prisma.join(x)})`);
-
-  // Query assumes that the update clause will always run
-  // word and definition are included as they are required properties for the "insertion"
-  const query = Prisma.sql`
-    INSERT INTO Term (id, studySetId, word, definition, \`rank\`)
-    VALUES ${Prisma.join(formatted)}
-    ON DUPLICATE KEY UPDATE Term.\`rank\` = VALUES(\`rank\`)
-  `;
-
-  await prisma.$executeRaw(query);
+  // Update ranks using batch
+  await dbClient.batch(
+    terms.map((t, i) =>
+      dbClient
+        .update(term)
+        .set({ rank: i })
+        .where(eq(term.id, t.id)),
+    ),
+  );
 };

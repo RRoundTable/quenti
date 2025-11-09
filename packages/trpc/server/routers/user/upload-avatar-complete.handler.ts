@@ -1,4 +1,6 @@
 import { getUserAvatarUrl } from "@quenti/images/server";
+import { eq } from "@quenti/drizzle";
+import { user } from "@quenti/drizzle/schema";
 
 import type { NonNullableUserContext } from "../../lib/types";
 
@@ -12,10 +14,10 @@ export const uploadAvatarCompleteHandler = async ({
   const url = await getUserAvatarUrl(ctx.session.user.id);
   if (!url) return;
 
-  await ctx.prisma.user.update({
-    where: { id: ctx.session.user.id },
-    data: { image: url },
-  });
+  await ctx.db
+    .update(user)
+    .set({ image: url })
+    .where(eq(user.id, ctx.session.user.id));
 };
 
 export default uploadAvatarCompleteHandler;

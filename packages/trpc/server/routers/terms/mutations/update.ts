@@ -1,34 +1,42 @@
-import { prisma } from "@quenti/prisma";
-import { Prisma, type Term } from "@quenti/prisma/client";
+import { db, eq } from "@quenti/drizzle";
+import { term } from "@quenti/drizzle/schema";
 
 export const bulkUpdateTerms = async (
-  terms: Pick<
-    Term,
-    | "id"
-    | "word"
-    | "definition"
-    | "wordRichText"
-    | "definitionRichText"
-    | "rank"
-  >[],
+  terms: Array<{
+    id: string;
+    word: string;
+    definition: string;
+    wordRichText: string | null;
+    definitionRichText: string | null;
+    rank: number;
+  }>,
   studySetId: string,
 ) => {
-  const vals = terms.map((term) => [
-    term.id,
-    term.word,
-    term.definition,
-    term.wordRichText,
-    term.definitionRichText,
-    term.rank,
-    studySetId,
-  ]);
+  if (terms.length === 0) return;
 
-  const formatted = vals.map((x) => Prisma.sql`(${Prisma.join(x)})`);
-  const query = Prisma.sql`
-    INSERT INTO Term (id, word, definition, wordRichText, definitionRichText, \`rank\`, studySetId)
-    VALUES ${Prisma.join(formatted)}
-    ON DUPLICATE KEY UPDATE word = VALUES(word), definition = VALUES(definition), wordRichText = VALUES(wordRichText), definitionRichText = VALUES(definitionRichText)
-  `;
-
-  await prisma.$executeRaw(query);
+  // Use batch insert/update for better performance
+  await db.batch(
+    terms.map((termData) =>
+      db
+        .insert(term)
+        .values({
+          id: termData.id,
+          word: termData.word,
+          definition: termData.definition,
+          wordRichText: termData.wordRichText,
+          definitionRichText: termData.definitionRichText,
+          rank: termData.rank,
+          studySetId,
+        })
+        .onConflictDoUpdate({
+          target: term.id,
+          set: {
+            word: termData.word,
+            definition: termData.definition,
+            wordRichText: termData.wordRichText,
+            definitionRichText: termData.definitionRichText,
+          },
+        }),
+    ),
+  );
 };

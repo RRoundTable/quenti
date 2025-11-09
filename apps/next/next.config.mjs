@@ -55,6 +55,40 @@ let config = {
   },
   reactStrictMode: true,
   swcMinify: true,
+  webpack: (config, { isServer, webpack }) => {
+    // Ignore .md files (like README.md from node_modules)
+    config.plugins.push(
+      new webpack.IgnorePlugin({
+        resourceRegExp: /\.md$/,
+      }),
+    );
+
+    // Ignore .d.ts files - they are TypeScript type definitions and shouldn't be bundled
+    // Use checkResource to properly ignore .d.ts files
+    config.plugins.push(
+      new webpack.IgnorePlugin({
+        checkResource(resource) {
+          return /\.d\.ts$/.test(resource);
+        },
+      }),
+    );
+
+    // Mark @libsql/client as external for server-side bundles
+    // This prevents webpack from bundling it and trying to parse .d.ts files
+    if (isServer) {
+      config.externals = [...(config.externals || []), "@libsql/client"];
+    }
+
+    // Exclude @libsql/client from client-side bundle (server-only package)
+    if (!isServer) {
+      config.resolve.alias = {
+        ...config.resolve.alias,
+        "@libsql/client": false,
+      };
+    }
+
+    return config;
+  },
   i18n: {
     locales: ["en"],
     defaultLocale: "en",

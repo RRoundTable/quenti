@@ -1,5 +1,5 @@
-import { connect } from "@planetscale/database";
-import { drizzle } from "drizzle-orm/planetscale-serverless";
+import { createClient } from "@libsql/client";
+import { drizzle } from "drizzle-orm/libsql";
 
 import { env } from "@quenti/env/server";
 
@@ -7,10 +7,9 @@ import * as schema from "./schema";
 
 export * from "drizzle-orm";
 
-const connection = env.PLANETSCALE
-  ? connect({
-      url: env.DATABASE_URL,
-    })
-  : null;
+const client = createClient({
+  url: env.DATABASE_URL,
+  authToken: env.TURSO_AUTH_TOKEN,
+});
 
-export const db = connection ? drizzle(connection, { schema }) : null;
+export const db = drizzle(client, { schema });

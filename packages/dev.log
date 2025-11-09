@@ -1,0 +1,506 @@
+$ dotenv -- turbo dev --scope "@quenti/next"
+• Packages in scope: @quenti/next
+• Running dev in 1 packages
+• Remote caching disabled
+@quenti/next:dev: cache bypass, force executing fa8986da34ae81b7
+@quenti/next:dev: $ next dev
+@quenti/next:dev:  ⚠ Port 3000 is in use, trying 3001 instead.
+@quenti/next:dev:    ▲ Next.js 14.0.4
+@quenti/next:dev:    - Local:        http://localhost:3001
+@quenti/next:dev:    - Experiments (use at your own risk):
+@quenti/next:dev:      · esmExternals
+@quenti/next:dev:      · instrumentationHook
+@quenti/next:dev: 
+@quenti/next:dev: npm error code ENOWORKSPACES
+@quenti/next:dev: npm error This command does not support workspaces.
+@quenti/next:dev: npm error A complete log of this run can be found in: /Users/wontakryu/.npm/_logs/2025-11-09T07_46_43_149Z-debug-0.log
+@quenti/next:dev:  ✓ Ready in 1582ms
+@quenti/next:dev: Browserslist: caniuse-lite is outdated. Please run:
+@quenti/next:dev:   npx update-browserslist-db@latest
+@quenti/next:dev:   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+@quenti/next:dev:  ○ Compiling /auth/login ...
+@quenti/next:dev:  ✓ Compiled /auth/login in 6s (4171 modules)
+@quenti/next:dev:  ○ Compiling /404 ...
+@quenti/next:dev:  ✓ Compiled /404 in 811ms (4179 modules)
+@quenti/next:dev: Warning: forwardRef render functions accept exactly two parameters: props and ref. Did you forget to use the ref parameter?
+@quenti/next:dev: Warning: Invalid DOM property `stop-color`. Did you mean `stopColor`?
+@quenti/next:dev:     at stop
+@quenti/next:dev:     at linearGradient
+@quenti/next:dev:     at defs
+@quenti/next:dev:     at svg
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Logo
+@quenti/next:dev:     at a
+@quenti/next:dev:     at LinkComponent (webpack-internal:///../../node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/client/link.js:104:19)
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at div
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Flex2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-KRPLQIP4.mjs:13:11)
+@quenti/next:dev:     at nav
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at LeftNav (webpack-internal:///./src/components/navbar/left-nav.tsx:42:20)
+@quenti/next:dev:     at header
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at div
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Flex2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-KRPLQIP4.mjs:13:11)
+@quenti/next:dev:     at Navbar (webpack-internal:///./src/components/navbar.tsx:58:74)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at div
+@quenti/next:dev:     at MainLayout (webpack-internal:///./src/layouts/main-layout.tsx:63:23)
+@quenti/next:dev:     at SessionProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/next-auth@4.24.5+84892e87040b131e/node_modules/next-auth/react/index.js:454:24)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at TelemetryProvider (webpack-internal:///./src/lib/telemetry.tsx:31:30)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at EnvironmentProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+react-env@3.1.0+5e44392892a7cd3e/node_modules/@chakra-ui/react-env/dist/chunk-VMD3UMGK.mjs:34:11)
+@quenti/next:dev:     at ColorModeProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+color-mode@2.2.0+5e44392892a7cd3e/node_modules/@chakra-ui/color-mode/dist/chunk-AMBGAKG2.mjs:29:5)
+@quenti/next:dev:     at ThemeProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:125:32)
+@quenti/next:dev:     at ThemeProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-MFVQSVQB.mjs:28:11)
+@quenti/next:dev:     at ChakraProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+provider@2.4.2+008f4781f39503eb/node_modules/@chakra-ui/provider/dist/chunk-3DDHO3UN.mjs:20:5)
+@quenti/next:dev:     at ChakraProvider2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+react@2.8.2+28c82b7c95d6a451/node_modules/@chakra-ui/react/dist/chunk-QAITB7GG.mjs:19:5)
+@quenti/next:dev:     at AppProviders (webpack-internal:///./src/common/app-providers.tsx:80:36)
+@quenti/next:dev:     at App (webpack-internal:///./src/pages/_app.tsx:14:13)
+@quenti/next:dev:     at Hydrate (/Users/wontakryu/personal/quenti/node_modules/.bun/@tanstack+react-query@4.36.1+dde3f20a083be258/node_modules/@tanstack/react-query/build/lib/Hydrate.js:47:3)
+@quenti/next:dev:     at QueryClientProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/@tanstack+react-query@4.36.1+dde3f20a083be258/node_modules/@tanstack/react-query/build/lib/QueryClientProvider.js:65:3)
+@quenti/next:dev:     at TRPCProvider (webpack-internal:///../../node_modules/.bun/@trpc+react-query@10.45.0+e595c5a406d5a192/node_modules/@trpc/react-query/dist/createHooksInternal-bdff7171.mjs:214:17)
+@quenti/next:dev:     at WithTRPC (webpack-internal:///../../node_modules/.bun/@trpc+next@10.45.0+a6eb583a13665562/node_modules/@trpc/next/dist/index.mjs:40:83)
+@quenti/next:dev:     at StyleRegistry (/Users/wontakryu/personal/quenti/node_modules/.bun/styled-jsx@5.1.1+5e44392892a7cd3e/node_modules/styled-jsx/dist/index/index.js:449:36)
+@quenti/next:dev:     at eY (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:22559)
+@quenti/next:dev:     at eI (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:17:1760)
+@quenti/next:dev:     at eD (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:17:3083)
+@quenti/next:dev:     at div
+@quenti/next:dev:     at eQ (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:26:763)
+@quenti/next:dev: Warning: Invalid DOM property `stroke-linecap`. Did you mean `strokeLinecap`?
+@quenti/next:dev:     at path
+@quenti/next:dev:     at svg
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Logo
+@quenti/next:dev:     at a
+@quenti/next:dev:     at LinkComponent (webpack-internal:///../../node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/client/link.js:104:19)
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at div
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Flex2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-KRPLQIP4.mjs:13:11)
+@quenti/next:dev:     at nav
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at LeftNav (webpack-internal:///./src/components/navbar/left-nav.tsx:42:20)
+@quenti/next:dev:     at header
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at div
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Flex2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-KRPLQIP4.mjs:13:11)
+@quenti/next:dev:     at Navbar (webpack-internal:///./src/components/navbar.tsx:58:74)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at div
+@quenti/next:dev:     at MainLayout (webpack-internal:///./src/layouts/main-layout.tsx:63:23)
+@quenti/next:dev:     at SessionProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/next-auth@4.24.5+84892e87040b131e/node_modules/next-auth/react/index.js:454:24)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at TelemetryProvider (webpack-internal:///./src/lib/telemetry.tsx:31:30)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at EnvironmentProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+react-env@3.1.0+5e44392892a7cd3e/node_modules/@chakra-ui/react-env/dist/chunk-VMD3UMGK.mjs:34:11)
+@quenti/next:dev:     at ColorModeProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+color-mode@2.2.0+5e44392892a7cd3e/node_modules/@chakra-ui/color-mode/dist/chunk-AMBGAKG2.mjs:29:5)
+@quenti/next:dev:     at ThemeProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:125:32)
+@quenti/next:dev:     at ThemeProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-MFVQSVQB.mjs:28:11)
+@quenti/next:dev:     at ChakraProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+provider@2.4.2+008f4781f39503eb/node_modules/@chakra-ui/provider/dist/chunk-3DDHO3UN.mjs:20:5)
+@quenti/next:dev:     at ChakraProvider2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+react@2.8.2+28c82b7c95d6a451/node_modules/@chakra-ui/react/dist/chunk-QAITB7GG.mjs:19:5)
+@quenti/next:dev:     at AppProviders (webpack-internal:///./src/common/app-providers.tsx:80:36)
+@quenti/next:dev:     at App (webpack-internal:///./src/pages/_app.tsx:14:13)
+@quenti/next:dev:     at Hydrate (/Users/wontakryu/personal/quenti/node_modules/.bun/@tanstack+react-query@4.36.1+dde3f20a083be258/node_modules/@tanstack/react-query/build/lib/Hydrate.js:47:3)
+@quenti/next:dev:     at QueryClientProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/@tanstack+react-query@4.36.1+dde3f20a083be258/node_modules/@tanstack/react-query/build/lib/QueryClientProvider.js:65:3)
+@quenti/next:dev:     at TRPCProvider (webpack-internal:///../../node_modules/.bun/@trpc+react-query@10.45.0+e595c5a406d5a192/node_modules/@trpc/react-query/dist/createHooksInternal-bdff7171.mjs:214:17)
+@quenti/next:dev:     at WithTRPC (webpack-internal:///../../node_modules/.bun/@trpc+next@10.45.0+a6eb583a13665562/node_modules/@trpc/next/dist/index.mjs:40:83)
+@quenti/next:dev:     at StyleRegistry (/Users/wontakryu/personal/quenti/node_modules/.bun/styled-jsx@5.1.1+5e44392892a7cd3e/node_modules/styled-jsx/dist/index/index.js:449:36)
+@quenti/next:dev:     at eY (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:22559)
+@quenti/next:dev:     at eI (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:17:1760)
+@quenti/next:dev:     at eD (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:17:3083)
+@quenti/next:dev:     at div
+@quenti/next:dev:     at eQ (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:26:763)
+@quenti/next:dev: Warning: Invalid DOM property `stroke-linejoin`. Did you mean `strokeLinejoin`?
+@quenti/next:dev:     at path
+@quenti/next:dev:     at svg
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Logo
+@quenti/next:dev:     at a
+@quenti/next:dev:     at LinkComponent (webpack-internal:///../../node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/client/link.js:104:19)
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at div
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Flex2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-KRPLQIP4.mjs:13:11)
+@quenti/next:dev:     at nav
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at LeftNav (webpack-internal:///./src/components/navbar/left-nav.tsx:42:20)
+@quenti/next:dev:     at header
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at eval (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-ZHMYA64R.mjs:24:5)
+@quenti/next:dev:     at HStack
+@quenti/next:dev:     at div
+@quenti/next:dev:     at /Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:70:25
+@quenti/next:dev:     at ChakraComponent (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-5PL47M24.mjs:50:102)
+@quenti/next:dev:     at Flex2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+layout@2.3.1+5e44392892a7cd3e/node_modules/@chakra-ui/layout/dist/chunk-KRPLQIP4.mjs:13:11)
+@quenti/next:dev:     at Navbar (webpack-internal:///./src/components/navbar.tsx:58:74)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at div
+@quenti/next:dev:     at MainLayout (webpack-internal:///./src/layouts/main-layout.tsx:63:23)
+@quenti/next:dev:     at SessionProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/next-auth@4.24.5+84892e87040b131e/node_modules/next-auth/react/index.js:454:24)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at TelemetryProvider (webpack-internal:///./src/lib/telemetry.tsx:31:30)
+@quenti/next:dev:     at a (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:2941)
+@quenti/next:dev:     at EnvironmentProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+react-env@3.1.0+5e44392892a7cd3e/node_modules/@chakra-ui/react-env/dist/chunk-VMD3UMGK.mjs:34:11)
+@quenti/next:dev:     at ColorModeProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+color-mode@2.2.0+5e44392892a7cd3e/node_modules/@chakra-ui/color-mode/dist/chunk-AMBGAKG2.mjs:29:5)
+@quenti/next:dev:     at ThemeProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/@emotion+react@11.11.3+5e44392892a7cd3e/node_modules/@emotion/react/dist/emotion-element-48d2c2e4.cjs.dev.js:125:32)
+@quenti/next:dev:     at ThemeProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+system@2.6.2+c95e1792b7ce1582/node_modules/@chakra-ui/system/dist/chunk-MFVQSVQB.mjs:28:11)
+@quenti/next:dev:     at ChakraProvider (webpack-internal:///../../node_modules/.bun/@chakra-ui+provider@2.4.2+008f4781f39503eb/node_modules/@chakra-ui/provider/dist/chunk-3DDHO3UN.mjs:20:5)
+@quenti/next:dev:     at ChakraProvider2 (webpack-internal:///../../node_modules/.bun/@chakra-ui+react@2.8.2+28c82b7c95d6a451/node_modules/@chakra-ui/react/dist/chunk-QAITB7GG.mjs:19:5)
+@quenti/next:dev:     at AppProviders (webpack-internal:///./src/common/app-providers.tsx:80:36)
+@quenti/next:dev:     at App (webpack-internal:///./src/pages/_app.tsx:14:13)
+@quenti/next:dev:     at Hydrate (/Users/wontakryu/personal/quenti/node_modules/.bun/@tanstack+react-query@4.36.1+dde3f20a083be258/node_modules/@tanstack/react-query/build/lib/Hydrate.js:47:3)
+@quenti/next:dev:     at QueryClientProvider (/Users/wontakryu/personal/quenti/node_modules/.bun/@tanstack+react-query@4.36.1+dde3f20a083be258/node_modules/@tanstack/react-query/build/lib/QueryClientProvider.js:65:3)
+@quenti/next:dev:     at TRPCProvider (webpack-internal:///../../node_modules/.bun/@trpc+react-query@10.45.0+e595c5a406d5a192/node_modules/@trpc/react-query/dist/createHooksInternal-bdff7171.mjs:214:17)
+@quenti/next:dev:     at WithTRPC (webpack-internal:///../../node_modules/.bun/@trpc+next@10.45.0+a6eb583a13665562/node_modules/@trpc/next/dist/index.mjs:40:83)
+@quenti/next:dev:     at StyleRegistry (/Users/wontakryu/personal/quenti/node_modules/.bun/styled-jsx@5.1.1+5e44392892a7cd3e/node_modules/styled-jsx/dist/index/index.js:449:36)
+@quenti/next:dev:     at eY (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:8:22559)
+@quenti/next:dev:     at eI (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:17:1760)
+@quenti/next:dev:     at eD (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:17:3083)
+@quenti/next:dev:     at div
+@quenti/next:dev:     at eQ (/Users/wontakryu/personal/quenti/node_modules/.bun/next@14.0.4+dde3f20a083be258/node_modules/next/dist/compiled/next-server/pages.runtime.dev.js:26:763)
+@quenti/next:dev:  ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ○ Compiling /api/auth/[...nextauth] ...
+@quenti/next:dev:  ✓ Compiled /api/auth/[...nextauth] in 955ms (4384 modules)
+@quenti/next:dev: Warning: forwardRef render functions accept exactly two parameters: props and ref. Did you forget to use the ref parameter?
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: [DrizzleAdapter] createUser called with: {
+@quenti/next:dev:   name: '류원탁 (RoundTable)',
+@quenti/next:dev:   email: 'ryu071511@gmail.com',
+@quenti/next:dev:   image: 'https://lh3.googleusercontent.com/a/ACg8ocIuEmk6PPkELzvM9z5_hpEe8bd4AROnL8EyUgt_hjj6bK9mFwTP=s96-c',
+@quenti/next:dev:   emailVerified: null
+@quenti/next:dev: }
+@quenti/next:dev: [next-auth][error][adapter_error_createUser] 
+@quenti/next:dev: https://next-auth.js.org/errors#adapter_error_createuser _quenti_drizzle_schema__WEBPACK_IMPORTED_MODULE_5__.user.username.isNotNull is not a function {
+@quenti/next:dev:   message: '_quenti_drizzle_schema__WEBPACK_IMPORTED_MODULE_5__.user.username.isNotNull is not a function',
+@quenti/next:dev:   stack: 'TypeError: _quenti_drizzle_schema__WEBPACK_IMPORTED_MODULE_5__.user.username.isNotNull is not a function\n' +
+@quenti/next:dev:     '    at createUser (webpack-internal:///(api)/../../packages/auth/drizzle-adapter.ts:33:155)\n' +
+@quenti/next:dev:     '    at _callee2$ (/Users/wontakryu/personal/quenti/node_modules/.bun/next-auth@4.24.5+84892e87040b131e/node_modules/next-auth/core/errors.js:365:29)\n' +
+@quenti/next:dev:     '    at tryCatch (/Users/wontakryu/personal/quenti/node_modules/.bun/@babel+runtime@7.23.7/node_modules/@babel/runtime/helpers/regeneratorRuntime.js:45:16)\n' +
+@quenti/next:dev:     '    at Generator.<anonymous> (/Users/wontakryu/personal/quenti/node_modules/.bun/@babel+runtime@7.23.7/node_modules/@babel/runtime/helpers/regeneratorRuntime.js:133:17)\n' +
+@quenti/next:dev:     '    at Generator.next (/Users/wontakryu/personal/quenti/node_modules/.bun/@babel+runtime@7.23.7/node_modules/@babel/runtime/helpers/regeneratorRuntime.js:74:21)\n' +
+@quenti/next:dev:     '    at asyncGeneratorStep (/Users/wontakryu/personal/quenti/node_modules/.bun/@babel+runtime@7.23.7/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:24)\n' +
+@quenti/next:dev:     '    at _next (/Users/wontakryu/personal/quenti/node_modules/.bun/@babel+runtime@7.23.7/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:9)\n' +
+@quenti/next:dev:     '    at /Users/wontakryu/personal/quenti/node_modules/.bun/@babel+runtime@7.23.7/node_modules/@babel/runtime/helpers/asyncToGenerator.js:27:7\n' +
+@quenti/next:dev:     '    at new Promise (<anonymous>)\n' +
+@quenti/next:dev:     '    at /Users/wontakryu/personal/quenti/node_modules/.bun/@babel+runtime@7.23.7/node_modules/@babel/runtime/helpers/asyncToGenerator.js:19:12\n' +
+@quenti/next:dev:     '    at callbackHandler (/Users/wontakryu/personal/quenti/node_modules/.bun/next-auth@4.24.5+84892e87040b131e/node_modules/next-auth/core/lib/callback-handler.js:186:22)\n' +
+@quenti/next:dev:     '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+@quenti/next:dev:     '    at async Object.callback (/Users/wontakryu/personal/quenti/node_modules/.bun/next-auth@4.24.5+84892e87040b131e/node_modules/next-auth/core/routes/callback.js:119:13)\n' +
+@quenti/next:dev:     '    at async AuthHandler (/Users/wontakryu/personal/quenti/node_modules/.bun/next-auth@4.24.5+84892e87040b131e/node_modules/next-auth/core/index.js:208:28)\n' +
+@quenti/next:dev:     '    at async NextAuthApiHandler (/Users/wontakryu/personal/quenti/node_modules/.bun/next-auth@4.24.5+84892e87040b131e/node_modules/next-auth/next/index.js:22:19)',
+@quenti/next:dev:   name: 'TypeError'
+@quenti/next:dev: }
+@quenti/next:dev:  ✓ Compiled in 113ms (2070 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 98ms (2070 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 100ms (2070 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: [DrizzleAdapter] createUser called with: {
+@quenti/next:dev:   name: '류원탁 (RoundTable)',
+@quenti/next:dev:   email: 'ryu071511@gmail.com',
+@quenti/next:dev:   image: 'https://lh3.googleusercontent.com/a/ACg8ocIuEmk6PPkELzvM9z5_hpEe8bd4AROnL8EyUgt_hjj6bK9mFwTP=s96-c',
+@quenti/next:dev:   emailVerified: null
+@quenti/next:dev: }
+@quenti/next:dev:  ○ Compiling /onboarding ...
+@quenti/next:dev:  ✓ Compiled /onboarding in 837ms (4710 modules)
+@quenti/next:dev:  ✓ Compiled /404 in 403ms (4718 modules)
+@quenti/next:dev: Warning: forwardRef render functions accept exactly two parameters: props and ref. Did you forget to use the ref parameter?
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ○ Compiling /api/trpc/[trpc] ...
+@quenti/next:dev:  ✓ Compiled /api/trpc/[trpc] in 2.7s (3817 modules)
+@quenti/next:dev: ❌ tRPC failed on user.me: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: ❌ tRPC failed on user.me: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.me: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.me: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev:  ✓ Compiled in 362ms (3811 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 284ms (2028 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled /404 in 435ms (4513 modules)
+@quenti/next:dev: Warning: forwardRef render functions accept exactly two parameters: props and ref. Did you forget to use the ref parameter?
+@quenti/next:dev:  ○ Compiling /api/auth/[...nextauth] ...
+@quenti/next:dev:  ✓ Compiled /api/auth/[...nextauth] in 701ms (2237 modules)
+@quenti/next:dev:  ○ Compiling /api/trpc/[trpc] ...
+@quenti/next:dev:  ✓ Compiled /api/trpc/[trpc] in 2.2s (3817 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ○ Compiling /onboarding/theme ...
+@quenti/next:dev:  ✓ Compiled /onboarding/theme in 1006ms (6740 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ○ Compiling /onboarding/username ...
+@quenti/next:dev:  ✓ Compiled /onboarding/username in 994ms (7317 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev: ❌ tRPC failed on user.checkUsername: Cannot read properties of undefined (reading 'user')
+@quenti/next:dev:  ✓ Compiled in 263ms (4265 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 238ms (4259 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 316ms (4259 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 226ms (4259 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: [36mdebug[0m - user.changeUsername {
+@quenti/next:dev:   user: {
+@quenti/next:dev:     name: '류원탁 (RoundTable)',
+@quenti/next:dev:     email: 'ryu071511@gmail.com',
+@quenti/next:dev:     image: 'https://lh3.googleusercontent.com/a/ACg8ocIuEmk6PPkELzvM9z5_hpEe8bd4AROnL8EyUgt_hjj6bK9mFwTP=s96-c',
+@quenti/next:dev:     id: '8IGHZVQDp4yUykkOPK7L9',
+@quenti/next:dev:     username: 'RoundTable',
+@quenti/next:dev:     displayName: true,
+@quenti/next:dev:     type: 'Student',
+@quenti/next:dev:     banned: false,
+@quenti/next:dev:     flags: 0,
+@quenti/next:dev:     completedOnboarding: false,
+@quenti/next:dev:     organizationId: null,
+@quenti/next:dev:     isOrgEligible: true
+@quenti/next:dev:   }
+@quenti/next:dev: } {
+@quenti/next:dev:   startTime: 1762675037559,
+@quenti/next:dev:   path: '/api/trpc/user.changeUsername?batch=1',
+@quenti/next:dev:   method: 'POST',
+@quenti/next:dev:   host: 'localhost:3001',
+@quenti/next:dev:   userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36',
+@quenti/next:dev:   scheme: 'https',
+@quenti/next:dev:   ip: '::1',
+@quenti/next:dev:   region: undefined,
+@quenti/next:dev:   statusCode: 200
+@quenti/next:dev: }
+@quenti/next:dev:  ○ Compiling /onboarding/account-type ...
+@quenti/next:dev:  ✓ Compiled /onboarding/account-type in 814ms (7291 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: ❌ tRPC failed on user.setUserType: Cannot convert undefined or null to object
+@quenti/next:dev:  ✓ Compiled in 223ms (4315 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 248ms (4315 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 236ms (4310 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 410ms (4310 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 228ms (4310 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled in 234ms (4310 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ○ Compiling /404 ...
+@quenti/next:dev:  ✓ Compiled /404 in 942ms (7183 modules)
+@quenti/next:dev: Warning: forwardRef render functions accept exactly two parameters: props and ref. Did you forget to use the ref parameter?
+@quenti/next:dev:  ○ Compiling /api/auth/[...nextauth] ...
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev:  ✓ Compiled /api/auth/[...nextauth] in 708ms (4316 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: ❌ tRPC failed on user.setUserType: Cannot convert undefined or null to object
+@quenti/next:dev:  ✓ Compiled in 326ms (4316 modules)
+@quenti/next:dev:  ✓ Compiled in 214ms (4316 modules)
+@quenti/next:dev: <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Can't resolve '@quenti/console/next.mjs' in '/Users/wontakryu/personal/quenti/apps/next'
+@quenti/next:dev: <w> while resolving '@quenti/console/next.mjs' in /Users/wontakryu/personal/quenti/apps/next as file
+@quenti/next:dev: <w>  at resolve esm file @quenti/console/next.mjs
+@quenti/next:dev: <w>  at file dependencies /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at file /Users/wontakryu/personal/quenti/apps/next/next.config.mjs
+@quenti/next:dev: <w>  at resolve commonjs /Users/wontakryu/personal/quenti/apps/next/next.config.mjs

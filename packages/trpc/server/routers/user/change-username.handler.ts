@@ -1,4 +1,6 @@
 import { failsPrecondition } from "@quenti/lib/usernames";
+import { eq } from "@quenti/drizzle";
+import { user } from "@quenti/drizzle/schema";
 
 import { TRPCError } from "@trpc/server";
 
@@ -37,14 +39,10 @@ export const changeUsernameHandler = async ({
     }
   } catch {}
 
-  await ctx.prisma.user.update({
-    where: {
-      id: ctx.session.user.id,
-    },
-    data: {
-      username: input.username,
-    },
-  });
+  await ctx.db
+    .update(user)
+    .set({ username: input.username })
+    .where(eq(user.id, ctx.session.user.id));
 };
 
 export default changeUsernameHandler;

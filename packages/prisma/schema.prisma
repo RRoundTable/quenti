@@ -13,7 +13,7 @@ generator zod {
 }
 
 datasource db {
-  provider     = "mysql"
+  provider     = "sqlite"
   // NOTE: When using postgresql, mysql or sqlserver, uncomment the @db.Text annotations in model Account below
   // Further reading:
   // https://next-auth.js.org/adapters/prisma#create-the-prisma-schema
@@ -29,12 +29,12 @@ model Account {
   type              String
   provider          String
   providerAccountId String
-  refresh_token     String? @db.Text
-  access_token      String? @db.Text
+  refresh_token     String?
+  access_token      String?
   expires_at        Int?
   token_type        String?
   scope             String?
-  id_token          String? @db.Text
+  id_token          String?
   session_state     String?
   user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
 
@@ -52,11 +52,6 @@ model Session {
   @@index([userId])
 }
 
-enum UserType {
-  Student
-  Teacher
-}
-
 model User {
   id                  String    @id @default(cuid())
   name                String?
@@ -64,7 +59,7 @@ model User {
   email               String    @unique
   emailVerified       DateTime?
   image               String?
-  type                UserType  @default(Student)
+  type                String    @default("Student")
   verified            Boolean   @default(false)
   createdAt           DateTime  @default(now())
   lastSeenAt          DateTime  @default(now())
@@ -72,7 +67,7 @@ model User {
   displayName         Boolean   @default(true)
   flags               Int       @default(0)
   /// @zod.custom(imports.userMetadataSchema)
-  metadata            Json?
+  metadata            String?
   completedOnboarding Boolean   @default(false)
   isOrgEligible       Boolean   @default(false)
   organizationId      String?
@@ -122,7 +117,7 @@ model Organization {
   published Boolean   @default(false)
   deletedAt DateTime?
   /// @zod.custom(imports.orgMetadataSchema)
-  metadata  Json?
+  metadata  String?
 
   domains        OrganizationDomain[]
   members        OrganizationMembership[]
@@ -132,15 +127,10 @@ model Organization {
   classes        Class[]
 }
 
-enum OrganizationDomainType {
-  Base
-  Student
-}
-
 model OrganizationDomain {
-  id              String                 @id @default(cuid())
+  id              String  @id @default(cuid())
   orgId           String
-  type            OrganizationDomainType
+  type            String
   requestedDomain String
   domain          String?                @unique
   verifiedEmail   String
@@ -155,19 +145,13 @@ model OrganizationDomain {
   @@index([orgId])
 }
 
-enum MembershipRole {
-  Member
-  Admin
-  Owner
-}
-
 model OrganizationMembership {
-  id       String         @id @default(cuid())
+  id       String  @id @default(cuid())
   orgId    String
-  userId   String         @unique
-  role     MembershipRole
+  userId   String  @unique
+  role     String
   /// @zod.custom(imports.orgMembershipMetadata)
-  metadata Json?
+  metadata String?
 
   organization Organization @relation(fields: [orgId], references: [id], onDelete: Cascade)
   user         User         @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -180,7 +164,7 @@ model PendingOrganizationInvite {
   orgId  String
   userId String?
   email  String
-  role   MembershipRole
+  role   String
 
   organization Organization @relation(fields: [orgId], references: [id], onDelete: Cascade)
   user         User?        @relation(fields: [userId], references: [id], onDelete: SetNull)
@@ -254,17 +238,12 @@ model ClassJoinCode {
   @@index([classId])
 }
 
-enum ClassMembershipType {
-  Student
-  Teacher
-}
-
 model ClassMembership {
-  id        String              @id @default(cuid())
+  id        String  @id @default(cuid())
   classId   String
   userId    String
   email     String
-  type      ClassMembershipType
+  type      String
   viewedAt  DateTime?
   sectionId String?
   deletedAt DateTime?
@@ -305,7 +284,7 @@ model PendingClassInvite {
   classId   String
   userId    String?
   email     String
-  type      ClassMembershipType
+  type      String
   sectionId String?
 
   class Class @relation(fields: [classId], references: [id], onDelete: Cascade)
@@ -328,17 +307,13 @@ model ClassPreferences {
   @@index([membershipId])
 }
 
-enum AssignmentType {
-  Collab
-}
-
 model Assignment {
-  id          String         @id @default(cuid())
+  id          String  @id @default(cuid())
   classId     String
   sectionId   String
-  type        AssignmentType
-  title       String         @db.VarChar(255)
-  description Json?
+  type        String
+  title       String
+  description String?
   templateId  String?
   studySetId  String?
   createdAt   DateTime       @default(now())
@@ -388,12 +363,12 @@ model StudySet {
   assignment         Assignment?        @relation(fields: [assignmentId], references: [id], onDelete: SetNull)
   created            Boolean            @default(true)
   createdAt          DateTime           @default(now())
-  savedAt            DateTime           @default(now()) @updatedAt
-  type               StudySetType       @default(Default)
-  title              String             @db.VarChar(255)
-  description        String             @db.VarChar(2000)
-  tags               Json               @default("[]")
-  visibility         StudySetVisibility @default(Public)
+  savedAt            DateTime  @default(now()) @updatedAt
+  type               String    @default("Default")
+  title              String
+  description        String
+  tags               String    @default("[]")
+  visibility         String    @default("Public")
   wordLanguage       String             @default("en")
   definitionLanguage String             @default("en")
   cortexStale        Boolean            @default(true)
@@ -428,9 +403,9 @@ model StudySetCollaborator {
 }
 
 model StudySetCollab {
-  id              String             @id @default(cuid())
-  studySetId      String             @unique
-  type            StudySetCollabType
+  id              String  @id @default(cuid())
+  studySetId      String  @unique
+  type            String
   minTermsPerUser Int?
   maxTermsPerUser Int?
 
@@ -438,16 +413,11 @@ model StudySetCollab {
   topics   StudySetCollabTopic[]
 }
 
-enum StudySetCollabType {
-  Default
-  Topic
-}
-
 model StudySetCollabTopic {
   id          String  @id @default(cuid())
   collabId    String
-  topic       String  @db.VarChar(255)
-  description String? @db.VarChar(2000)
+  topic       String
+  description String?
   rank        Int
 
   minTerms Int
@@ -474,17 +444,6 @@ model StudySetCollabTopicAssignee {
   @@index([memberId])
 }
 
-enum StudySetType {
-  Default
-  Collab
-}
-
-enum StudySetVisibility {
-  Private
-  Unlisted
-  Public
-  Class
-}
 
 model AllowedClassesOnStudySets {
   studySetId String
@@ -512,10 +471,10 @@ model Folder {
   id           String               @id @default(cuid())
   createdAt    DateTime             @default(now())
   userId       String
-  user         User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
-  title        String               @db.VarChar(255)
+  user         User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title        String
   slug         String?
-  description  String               @db.VarChar(2000)
+  description  String
   studySets    StudySetsOnFolders[]
   containers   Container[]
   leaderboards Leaderboard[]
@@ -561,11 +520,11 @@ model FoldersOnClasses {
 
 model Term {
   id                 String  @id @default(cuid())
-  word               String  @db.VarChar(1000)
-  definition         String  @db.VarChar(1000)
-  wordRichText       Json?
-  definitionRichText Json?
-  assetUrl           String? @db.VarChar(255)
+  word               String
+  definition         String
+  wordRichText       String?
+  definitionRichText String?
+  assetUrl           String?
   rank               Int
   studySetId         String
   ephemeral          Boolean @default(false)
@@ -590,15 +549,10 @@ model Term {
   @@index([submissionId])
 }
 
-enum DistractorType {
-  Word
-  Definition
-}
-
 model Distractor {
-  termId        String         @db.Char(25)
-  distractingId String         @db.Char(25)
-  type          DistractorType
+  termId        String
+  distractingId String
+  type          String
 
   term Term @relation(name: "distractor-term-id", fields: [termId], references: [id], onDelete: Cascade)
 
@@ -607,12 +561,12 @@ model Distractor {
 }
 
 model Leaderboard {
-  id       String          @id @default(cuid())
+  id       String  @id @default(cuid())
   entityId String
-  type     LeaderboardType
+  type     String
 
-  studySet   StudySet?   @relation(fields: [entityId], references: [id], map: "leaderboard_study_set", onDelete: Cascade)
-  folder     Folder?     @relation(fields: [entityId], references: [id], map: "leaderboard_folder", onDelete: Cascade)
+  studySet   StudySet?   @relation(fields: [entityId], references: [id], onDelete: Cascade)
+  folder     Folder?     @relation(fields: [entityId], references: [id], onDelete: Cascade)
   highscores Highscore[]
 
   @@unique([entityId, type])
@@ -637,75 +591,34 @@ model Highscore {
 model EntityShare {
   id       String     @id
   entityId String     @unique
-  type     EntityType
-}
-
-enum EntityType {
-  StudySet
-  Folder
-}
-
-enum StudiableMode {
-  Flashcards
-  Learn
-}
-
-enum LearnMode {
-  Learn
-  Review
-}
-
-enum LeaderboardType {
-  Match
-}
-
-enum StudySetAnswerMode {
-  Word
-  Definition
-  Both
-}
-
-enum LimitedStudySetAnswerMode {
-  Word
-  Definition
-}
-
-enum MultipleAnswerMode {
-  One
-  All
-  Unknown
-}
-
-enum ContainerType {
-  StudySet
-  Folder
+  type     String
 }
 
 model Container {
-  id                   String                    @id @default(cuid())
+  id                   String  @id @default(cuid())
   entityId             String
-  type                 ContainerType
+  type                 String
   userId               String
   viewedAt             DateTime
-  user                 User                      @relation(fields: [userId], references: [id], onDelete: Cascade)
-  shuffleFlashcards    Boolean                   @default(false)
-  learnRound           Int                       @default(0)
-  learnMode            LearnMode                 @default(Learn)
-  shuffleLearn         Boolean                   @default(false)
-  studyStarred         Boolean                   @default(false)
-  answerWith           StudySetAnswerMode        @default(Word)
-  multipleAnswerMode   MultipleAnswerMode        @default(Unknown)
-  extendedFeedbackBank Boolean                   @default(false)
-  enableCardsSorting   Boolean                   @default(false)
-  cardsRound           Int                       @default(0)
-  cardsStudyStarred    Boolean                   @default(false)
-  cardsAnswerWith      LimitedStudySetAnswerMode @default(Definition)
-  matchStudyStarred    Boolean                   @default(false)
+  user                 User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  shuffleFlashcards    Boolean @default(false)
+  learnRound           Int     @default(0)
+  learnMode            String  @default("Learn")
+  shuffleLearn         Boolean @default(false)
+  studyStarred         Boolean @default(false)
+  answerWith           String  @default("Word")
+  multipleAnswerMode   String  @default("Unknown")
+  extendedFeedbackBank Boolean @default(false)
+  enableCardsSorting   Boolean @default(false)
+  cardsRound           Int     @default(0)
+  cardsStudyStarred    Boolean @default(false)
+  cardsAnswerWith      String  @default("Definition")
+  matchStudyStarred    Boolean @default(false)
 
   starredTerms   StarredTerm[]
   studiableTerms StudiableTerm[]
-  studySet       StudySet?       @relation(fields: [entityId], references: [id], map: "container_study_set", onDelete: Cascade)
-  folder         Folder?         @relation(fields: [entityId], references: [id], map: "container_folder", onDelete: Cascade)
+  studySet       StudySet?   @relation(fields: [entityId], references: [id], onDelete: Cascade)
+  folder         Folder?     @relation(fields: [entityId], references: [id], onDelete: Cascade)
 
   @@unique([userId, entityId, type])
   @@index([entityId])
@@ -715,7 +628,7 @@ model StudiableTerm {
   userId          String
   termId          String
   containerId     String
-  mode            StudiableMode @default(Learn)
+  mode            String        @default("Learn")
   correctness     Int
   appearedInRound Int?
   incorrectCount  Int           @default(0)

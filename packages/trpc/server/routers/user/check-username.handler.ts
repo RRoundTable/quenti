@@ -1,4 +1,6 @@
 import { failsPrecondition } from "@quenti/lib/usernames";
+import { eq } from "@quenti/drizzle";
+import { user } from "@quenti/drizzle/schema";
 
 import { importConsole } from "../../../console";
 import { usernameProfanity } from "../../common/profanity";
@@ -30,14 +32,14 @@ export const checkUsernameHandler = async ({
     }
   } catch {}
 
-  const user = await ctx.prisma.user.findUnique({
-    where: {
-      username: input.username,
-    },
-  });
+  const [existingUser] = await ctx.db
+    .select()
+    .from(user)
+    .where(eq(user.username, input.username))
+    .limit(1);
 
   return {
-    available: user === null || user.id === ctx.session.user.id,
+    available: existingUser === undefined || existingUser.id === ctx.session.user.id,
     isProfane: false,
   };
 };

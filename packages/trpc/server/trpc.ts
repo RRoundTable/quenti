@@ -31,7 +31,8 @@ import { getServerAuthSession } from "@quenti/auth";
  */
 import { env } from "@quenti/env/server";
 import type { EnabledFeature } from "@quenti/lib/feature";
-import { prisma } from "@quenti/prisma";
+import { db, eq } from "@quenti/drizzle";
+import { user } from "@quenti/drizzle/schema";
 
 import { TRPCError, initTRPC } from "@trpc/server";
 import type { CreateNextContextOptions } from "@trpc/server/adapters/next";
@@ -56,7 +57,7 @@ const createInnerTRPCContext = (opts: CreateContextOptions) => {
   return {
     req: opts.req,
     session: opts.session,
-    prisma,
+    db,
   };
 };
 
@@ -160,7 +161,10 @@ export const enforceUserIsAuthed = t.middleware(({ ctx, next }) => {
 
   if ((lastSeenAt || 0) < ms - lastSeenUpdateInterval) {
     void (async () => {
-      await prisma.$executeRaw`UPDATE User SET lastSeenAt = NOW() WHERE id = ${userId};`;
+      await db
+        .update(user)
+        .set({ lastSeenAt: now })
+        .where(eq(user.id, userId));
     })();
     userMap.set(userId, ms);
   }

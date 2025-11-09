@@ -1,7 +1,7 @@
 import type { Session } from "next-auth";
 import type { AxiomAPIRequest } from "next-axiom";
 
-import type { PrismaClient } from "@quenti/prisma/client";
+import type { db } from "@quenti/drizzle";
 
 export type HandlerInput = object;
 
@@ -10,13 +10,13 @@ export type UserContext = {
   session: {
     user: Session["user"];
   };
-  prisma: PrismaClient;
+  db: typeof db;
 };
 
 export type DefaultContext = {
   req: AxiomAPIRequest;
   session: Session | null;
-  prisma: PrismaClient;
+  db: typeof db;
 };
 
 export type NonNullableUserContext = {
@@ -24,5 +24,5 @@ export type NonNullableUserContext = {
   session: {
     user: NonNullable<Session["user"]>;
   };
-  prisma: PrismaClient;
+  db: typeof db;
 };

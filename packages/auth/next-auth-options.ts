@@ -3,11 +3,12 @@ import GoogleProvider from "next-auth/providers/google";
 
 import { env } from "@quenti/env/server";
 import { APP_URL } from "@quenti/lib/constants/url";
-import { prisma } from "@quenti/prisma";
+import { db, eq } from "@quenti/drizzle";
+import { whitelistedEmail } from "@quenti/drizzle/schema";
 
 import pjson from "../../apps/next/package.json";
 import { sendVerificationRequest } from "./magic-link";
-import { CustomPrismaAdapter } from "./prisma-adapter";
+import { DrizzleAdapter } from "./drizzle-adapter";
 
 const version = pjson.version;
 
@@ -39,14 +40,13 @@ export const authOptions: NextAuthOptions = {
     },
     async signIn({ user }) {
       if (env.ENABLE_EMAIL_WHITELIST === "true") {
-        if (
-          !(await prisma.whitelistedEmail.findUnique({
-            where: {
-              email: user.email!,
-            },
-          }))
-        )
-          return "/unauthorized";
+        const [whitelisted] = await db
+          .select()
+          .from(whitelistedEmail)
+          .where(eq(whitelistedEmail.email, user.email!))
+          .limit(1);
+
+        if (!whitelisted) return "/unauthorized";
       }
 
       return true;
@@ -60,7 +60,7 @@ export const authOptions: NextAuthOptions = {
     error: "/auth/error",
   },
   // Configure one or more authentication providers
-  adapter: CustomPrismaAdapter(prisma),
+  adapter: DrizzleAdapter(),
   providers: [
     GoogleProvider({
       clientId: env.GOOGLE_CLIENT_ID,
