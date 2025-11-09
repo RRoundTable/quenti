@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
+    "@next-auth/prisma-adapter": "^1.0.7",
     "@quenti/emails": "workspace:*",
     "@quenti/env": "workspace:*",
     "@quenti/lib": "workspace:*",
